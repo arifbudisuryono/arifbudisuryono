@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Hello, I'm Arif Budi Suryono, fullstack developer from Sragen, Indonesia">
+  <picture><img src="./assets/hero.svg" width="100%" alt="Hello, I'm Arif Budi Suryono, fullstack developer from Sragen, Indonesia"></picture>
 </p>
 
 <p align="center">
@@ -13,20 +13,20 @@ I build web apps for running a business: point of sale, stock and sales tracking
 
 ## From CNC machines to code
 
-<img src="./assets/path.svg" width="100%" alt="2014: CNC machine operator. 2021: informatics student. 2024: software engineer. 2025: fullstack developer.">
+<picture><img src="./assets/path.svg" width="100%" alt="2014: CNC machine operator. 2021: informatics student. 2024: software engineer. 2025: fullstack developer."></picture>
 
 ## Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="./assets/pos.jpg" width="100%" alt="Point of sale dashboard with today's revenue, recent transactions and low stock">
+      <a href="https://www.arifbudisuryono.my.id/project"><img src="./assets/pos.jpg" width="100%" alt="Point of sale dashboard with today's revenue, recent transactions and low stock"></a>
       <h3>Point of Sale</h3>
       <p>Sales and stock for a business with more than one warehouse. Handles quotations and orders, and prints invoices, receipts and delivery notes.</p>
       <p><code>Laravel 12</code> <code>Tailwind</code> <code>Alpine.js</code></p>
     </td>
     <td width="50%" valign="top">
-      <img src="./assets/sales.jpg" width="100%" alt="Sales system dashboard with stock, revenue and latest transactions">
+      <a href="https://www.arifbudisuryono.my.id/project"><img src="./assets/sales.jpg" width="100%" alt="Sales system dashboard with stock, revenue and latest transactions"></a>
       <h3>Sales System</h3>
       <p>Every unit has its own QR code. Sales staff scan it to record the deal, with the buyer, time and GPS location.</p>
       <p><code>Next.js</code> <code>Prisma</code> <code>PostgreSQL</code></p>
@@ -52,4 +52,4 @@ I build web apps for running a business: point of sale, stock and sales tracking
 
 ## Tools I work with
 
-<img src="./assets/stack.svg" width="100%" alt="Laravel, PHP, React, Next.js, JavaScript, Tailwind, Alpine.js, Prisma, PostgreSQL, MySQL">
+<picture><img src="./assets/stack.svg" width="100%" alt="Laravel, PHP, React, Next.js, JavaScript, Tailwind, Alpine.js, Prisma, PostgreSQL, MySQL"></picture>

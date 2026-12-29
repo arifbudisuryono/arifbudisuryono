@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.arifbudisuryono.my.id/"><b>Portfolio</b></a> &nbsp;•&nbsp;
-  <a href="https://www.linkedin.com/in/arif-budi-suryono-15215016b/"><b>LinkedIn</b></a> &nbsp;•&nbsp;
-  <a href="https://www.instagram.com/arifbudisuryono/"><b>Instagram</b></a> &nbsp;•&nbsp;
-  <a href="https://www.arifbudisuryono.my.id/contact"><b>Contact</b></a>
+  <a href="https://www.arifbudisuryono.my.id/"><img src="./assets/btn-portfolio.svg" width="148" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/arif-budi-suryono-15215016b/"><img src="./assets/btn-linkedin.svg" width="148" alt="LinkedIn"></a>
+  <a href="https://www.instagram.com/arifbudisuryono/"><img src="./assets/btn-instagram.svg" width="148" alt="Instagram"></a>
+  <a href="https://www.arifbudisuryono.my.id/contact"><img src="./assets/btn-contact.svg" width="148" alt="Contact"></a>
 </p>
 
 I build web apps for running a business: point of sale, stock and sales tracking. Most of my work is in Laravel, React and Next.js, with AI as part of how I build.

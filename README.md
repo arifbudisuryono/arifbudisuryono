@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Hello, I'm Arif Budi Suryono, fullstack developer from Sragen, Indonesia">
+  <img src="./assets/hero.svg" width="100%" alt="Hello, I'm Arif Budi Suryono, fullstack developer from Sragen, Indonesia">
 </p>
 
 <p align="center">
